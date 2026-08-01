@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": "index_explicit_repository",
+  "authorised": true,
+  "repository_path": "/tmp/dawn-canary/example-repository",
+  "allowed_roots": ["/tmp/dawn-canary"],
+  "watcher_enabled": false,
+  "ui_enabled": false,
+  "listener_port": null,
+  "limits": {
+    "timeout_seconds": 300,
+    "max_files": 10000
+  },
+  "provenance": {
+    "upstream_commit": "d6be58ef9d43c574a2d1b0827ecc1e3c4846f0fe",
+    "artifact_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "attestation_verified": true,
+    "sbom_present": true
+  }
+}
