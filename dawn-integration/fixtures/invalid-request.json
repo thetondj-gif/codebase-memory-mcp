@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "operation": "project_deletion",
+  "authorised": false,
+  "repository_path": "/Users/alinton/.config/hermes/secrets",
+  "allowed_roots": ["/tmp/dawn-canary"],
+  "watcher_enabled": true,
+  "ui_enabled": true,
+  "listener_port": 9749,
+  "limits": {
+    "timeout_seconds": 5000,
+    "max_files": 1000000
+  },
+  "provenance": {
+    "upstream_commit": "unknown",
+    "artifact_sha256": "bad",
+    "attestation_verified": false,
+    "sbom_present": false
+  }
+}

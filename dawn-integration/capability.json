@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "capability_id": "dawn-structural-code-memory",
+  "source_repository": "thetondj-gif/codebase-memory-mcp",
+  "workstream_branch": "dawn/capability-foundry-wave-1-dco",
+  "status": "RESEARCHED",
+  "purpose": "Provide governed structural repository intelligence for architecture, symbols, call relationships and change-impact analysis.",
+  "integration_mode": "read-only-canary-adapter",
+  "read_write_classification": "repository-read-local-index-write",
+  "required_credentials": [],
+  "network_access": "disabled-at-runtime",
+  "persistent_ports": [],
+  "risk_rating": "medium-high",
+  "allowed_operations": [
+    "list_projects",
+    "index_explicit_repository",
+    "architecture_overview",
+    "structural_symbol_search",
+    "graph_code_search",
+    "retrieve_code_snippet",
+    "trace_calls",
+    "current_diff_impact_analysis",
+    "graph_status"
+  ],
+  "prohibited_operations": [
+    "runtime_binary_download",
+    "automatic_repository_watch",
+    "automatic_global_indexing",
+    "ui_launch",
+    "port_9749_listener",
+    "project_deletion",
+    "writable_adr_operations",
+    "production_runtime_activation"
+  ],
+  "dawn_v2_rebuild_separated": true,
+  "connected_to_dawn": false,
+  "production_verified": false
+}
